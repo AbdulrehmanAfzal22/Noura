@@ -14,7 +14,7 @@ function OutfitCard({product,duplicate=false}){
       <img src={imageUrl(photo.path)} alt="" loading="lazy" decoding="async"/>
       <span className="hood-arrow-bubble" aria-hidden="true"><ArrowUpRight size={15}/></span>
     </div>
-    <Heading as="h3"><i style={{backgroundColor:colour?.color_hex}} aria-hidden="true"/>{product.name}</Heading>
+    <h3><i style={{backgroundColor:colour?.color_hex}} aria-hidden="true"/>{product.name.replace(/\s+set$/i,'')}</h3>
     <p><ProductPrice product={product}/></p>
   </Link>;
 }
