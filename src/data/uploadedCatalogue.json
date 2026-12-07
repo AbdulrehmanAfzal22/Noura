@@ -1,0 +1,326 @@
+{
+  "products": [
+    {
+      "id": "cream-maroon-set",
+      "name": "Cream & Maroon Set",
+      "description": "A cream collared kurta and wide-leg trousers with a contrasting maroon dupatta.",
+      "status": "published",
+      "category_id": "occasion-edit",
+      "categories": {
+        "id": "occasion-edit",
+        "slug": "occasion-edit",
+        "name": "Occasion Edit",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "price_cents": null,
+      "enquiry_only": true,
+      "created_at": "2026-12-07T00:00:00+00:00",
+      "featured": true,
+      "best_seller": true,
+      "product_images": [
+        {
+          "id": "cream-maroon-set-front",
+          "path": "/assets/catalog/cream-maroon-set/front.webp",
+          "alt": "A cream collared kurta and wide-leg trousers with a contrasting maroon dupatta.",
+          "position": 0,
+          "color": "Cream"
+        }
+      ],
+      "product_variants": [],
+      "inquiry_colours": [
+        {
+          "color": "Cream",
+          "color_hex": "#e7d3af"
+        }
+      ]
+    },
+    {
+      "id": "dusty-blue-floral",
+      "name": "Dusty Blue Floral Set",
+      "description": "A V-neck floral kurta with straight trousers, contrast borders and a striped dupatta.",
+      "status": "published",
+      "category_id": "garden-prints",
+      "categories": {
+        "id": "garden-prints",
+        "slug": "garden-prints",
+        "name": "Garden Prints",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "price_cents": null,
+      "enquiry_only": true,
+      "created_at": "2026-12-06T23:00:00+00:00",
+      "featured": true,
+      "best_seller": false,
+      "product_images": [
+        {
+          "id": "dusty-blue-floral-front",
+          "path": "/assets/catalog/dusty-blue-floral/front.webp",
+          "alt": "A V-neck floral kurta with straight trousers, contrast borders and a striped dupatta.",
+          "position": 0,
+          "color": "Dusty Blue"
+        },
+        {
+          "id": "dusty-blue-floral-detail",
+          "path": "/assets/catalog/dusty-blue-floral/detail.webp",
+          "alt": "Closer view of the dusty blue floral outfit and striped dupatta",
+          "position": 1,
+          "color": "Dusty Blue"
+        }
+      ],
+      "product_variants": [],
+      "inquiry_colours": [
+        {
+          "color": "Dusty Blue",
+          "color_hex": "#7896aa"
+        }
+      ]
+    },
+    {
+      "id": "peach-botanical",
+      "name": "Peach Botanical Set",
+      "description": "A soft peach set with white botanical motifs and coordinated borders.",
+      "status": "published",
+      "category_id": "earth-tones",
+      "categories": {
+        "id": "earth-tones",
+        "slug": "earth-tones",
+        "name": "Earth Tones",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "price_cents": null,
+      "enquiry_only": true,
+      "created_at": "2026-12-06T22:00:00+00:00",
+      "featured": true,
+      "best_seller": true,
+      "product_images": [
+        {
+          "id": "peach-botanical-front",
+          "path": "/assets/catalog/peach-botanical/front.webp",
+          "alt": "A soft peach set with white botanical motifs and coordinated borders.",
+          "position": 0,
+          "color": "Peach"
+        }
+      ],
+      "product_variants": [],
+      "inquiry_colours": [
+        {
+          "color": "Peach",
+          "color_hex": "#dab495"
+        }
+      ]
+    },
+    {
+      "id": "olive-occasion",
+      "name": "Olive Occasion Set",
+      "description": "An olive set with intricate floral detailing, a bordered hem and a matching dupatta.",
+      "status": "published",
+      "category_id": "occasion-edit",
+      "categories": {
+        "id": "occasion-edit",
+        "slug": "occasion-edit",
+        "name": "Occasion Edit",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "price_cents": null,
+      "enquiry_only": true,
+      "created_at": "2026-12-06T21:00:00+00:00",
+      "featured": false,
+      "best_seller": true,
+      "product_images": [
+        {
+          "id": "olive-occasion-front",
+          "path": "/assets/catalog/olive-occasion/front.webp",
+          "alt": "An olive set with intricate floral detailing, a bordered hem and a matching dupatta.",
+          "position": 0,
+          "color": "Olive"
+        }
+      ],
+      "product_variants": [],
+      "inquiry_colours": [
+        {
+          "color": "Olive",
+          "color_hex": "#72663d"
+        }
+      ]
+    },
+    {
+      "id": "lilac-garden",
+      "name": "Lilac Garden Set",
+      "description": "A lilac floral kurta with striped trousers and a brightly bordered dupatta.",
+      "status": "published",
+      "category_id": "garden-prints",
+      "categories": {
+        "id": "garden-prints",
+        "slug": "garden-prints",
+        "name": "Garden Prints",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "price_cents": null,
+      "enquiry_only": true,
+      "created_at": "2026-12-06T20:00:00+00:00",
+      "featured": true,
+      "best_seller": true,
+      "product_images": [
+        {
+          "id": "lilac-garden-front",
+          "path": "/assets/catalog/lilac-garden/front.webp",
+          "alt": "A lilac floral kurta with striped trousers and a brightly bordered dupatta.",
+          "position": 0,
+          "color": "Lilac"
+        }
+      ],
+      "product_variants": [],
+      "inquiry_colours": [
+        {
+          "color": "Lilac",
+          "color_hex": "#c798c7"
+        }
+      ]
+    },
+    {
+      "id": "sand-vine",
+      "name": "Sand Vine Set",
+      "description": "Warm sand tones, sweeping brown vines and geometric borders across a coordinated set.",
+      "status": "published",
+      "category_id": "earth-tones",
+      "categories": {
+        "id": "earth-tones",
+        "slug": "earth-tones",
+        "name": "Earth Tones",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "price_cents": null,
+      "enquiry_only": true,
+      "created_at": "2026-12-06T19:00:00+00:00",
+      "featured": false,
+      "best_seller": false,
+      "product_images": [
+        {
+          "id": "sand-vine-front",
+          "path": "/assets/catalog/sand-vine/front.webp",
+          "alt": "Warm sand tones, sweeping brown vines and geometric borders across a coordinated set.",
+          "position": 0,
+          "color": "Sand"
+        }
+      ],
+      "product_variants": [],
+      "inquiry_colours": [
+        {
+          "color": "Sand",
+          "color_hex": "#bc966d"
+        }
+      ]
+    },
+    {
+      "id": "blue-floral-relaxed",
+      "name": "Blue Floral Relaxed Set",
+      "description": "A round-neck blue floral kurta, a relaxed shalwar and a striped floral dupatta.",
+      "status": "published",
+      "category_id": "garden-prints",
+      "categories": {
+        "id": "garden-prints",
+        "slug": "garden-prints",
+        "name": "Garden Prints",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "price_cents": null,
+      "enquiry_only": true,
+      "created_at": "2026-12-06T18:00:00+00:00",
+      "featured": false,
+      "best_seller": true,
+      "product_images": [
+        {
+          "id": "blue-floral-relaxed-front",
+          "path": "/assets/catalog/blue-floral-relaxed/front.webp",
+          "alt": "A round-neck blue floral kurta, a relaxed shalwar and a striped floral dupatta.",
+          "position": 0,
+          "color": "Powder Blue"
+        }
+      ],
+      "product_variants": [],
+      "inquiry_colours": [
+        {
+          "color": "Powder Blue",
+          "color_hex": "#95aeb5"
+        }
+      ]
+    },
+    {
+      "id": "taupe-meadow",
+      "name": "Taupe Meadow Set",
+      "description": "A taupe kurta with scattered floral sprigs, patterned trousers and a dotted dupatta.",
+      "status": "published",
+      "category_id": "earth-tones",
+      "categories": {
+        "id": "earth-tones",
+        "slug": "earth-tones",
+        "name": "Earth Tones",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "price_cents": null,
+      "enquiry_only": true,
+      "created_at": "2026-12-06T17:00:00+00:00",
+      "featured": false,
+      "best_seller": false,
+      "product_images": [
+        {
+          "id": "taupe-meadow-front",
+          "path": "/assets/catalog/taupe-meadow/front.webp",
+          "alt": "A taupe kurta with scattered floral sprigs, patterned trousers and a dotted dupatta.",
+          "position": 0,
+          "color": "Taupe"
+        }
+      ],
+      "product_variants": [],
+      "inquiry_colours": [
+        {
+          "color": "Taupe",
+          "color_hex": "#b39d83"
+        }
+      ]
+    },
+    {
+      "id": "sage-botanical",
+      "name": "Sage Botanical Set",
+      "description": "A sage set with oversized botanical motifs and a striped, floral-bordered dupatta.",
+      "status": "published",
+      "category_id": "earth-tones",
+      "categories": {
+        "id": "earth-tones",
+        "slug": "earth-tones",
+        "name": "Earth Tones",
+        "is_accessory": false,
+        "is_active": true
+      },
+      "price_cents": null,
+      "enquiry_only": true,
+      "created_at": "2026-12-06T16:00:00+00:00",
+      "featured": true,
+      "best_seller": true,
+      "product_images": [
+        {
+          "id": "sage-botanical-front",
+          "path": "/assets/catalog/sage-botanical/front.webp",
+          "alt": "A sage set with oversized botanical motifs and a striped, floral-bordered dupatta.",
+          "position": 0,
+          "color": "Sage"
+        }
+      ],
+      "product_variants": [],
+      "inquiry_colours": [
+        {
+          "color": "Sage",
+          "color_hex": "#9da28e"
+        }
+      ]
+    }
+  ]
+}

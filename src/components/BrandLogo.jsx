@@ -1,0 +1,1 @@
+export default function BrandLogo({className=''}){return <img className={`hood-logo ${className}`} src="/assets/brand/noura-wordmark.png" alt="Noùra by Anila" width="868" height="370" decoding="async"/>;}
